@@ -1,4 +1,14 @@
-/backend/venv
-/backend/.env
-*.env
+# Dependencias
+/frontend/node_modules/
 
+# Dotenv
+/frontend/.env
+/backend/.env
+
+# Backend
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
